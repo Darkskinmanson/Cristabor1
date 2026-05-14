@@ -1,0 +1,563 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+
+
+
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0a2a66;
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.search {
+    width: 40%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+/*NUEVA ACTUALIZACION MEJORADA YIYI*/
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0d2c5a;
+    padding: 10px 20px;
+    gap: 20px;
+}
+
+/* LOGO */
+.logo img {
+    height: 100px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* BUSCADOR */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.search-box input {
+    border: none;
+    padding: 8px 10px;
+    outline: none;
+    width: 250px;
+}
+
+.search-box button {
+    border: none;
+    background: #1e4fa3;
+    color: white;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #163d80;
+}
+
+/* MENÚ */
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+/* BANNER */
+.heroo {
+    position: relative;
+    height: 400px;
+
+    background-image: url("../img/cristabor2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Capa difuminada */
+.heroo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("../img/cristaborlogo.png");
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(8px);          /* 🔥 difuminado */
+    transform: scale(1.1);      /* evita bordes feos */
+}
+
+/* Capa oscura */
+.heroo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5); /* 🔥 oscurece */
+}
+
+/* Texto encima */
+.heroo-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.heroo-content h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.heroo-content p {
+    position: relative;
+    top: 200%;
+    left: 20%; /* ajusta según tu diseño */
+    transform: translateY(300%);
+
+    color: white;
+    font-size: 28px;      /* 🔥 tamaño más grande */
+    font-weight: bold;    /* 🔥 letra más “gordita” */
+    font-family: Arial, sans-serif; /* 🔥 tipo de letra */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.carrito {
+  padding: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f2f2f2;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.cart-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 40%;
+}
+
+.cart-info img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-desc {
+  font-size: 14px;
+  color: #555;
+}
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-controls button {
+  padding: 5px 10px;
+  border: none;
+  background: #1e3a8a;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart-controls span {
+  font-weight: bold;
+}
+
+.btn-delete {
+  background: #e11d48;
+}
+
+.total-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.btn-finalizar {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: gold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* GRID PRODUCTOS */
+.grid, .productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+
+
+
+
+
+
+.img-carrito {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+
+
+
+/* CARD */
+.card {
+    background: #B0C4DE;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 20%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card span {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+button {
+    background: #ffd700;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #ffcc00;
+}
+
+
+
+
+
+/* CARRITO */
+.carrito-container {
+    padding: 20px;
+}
+
+.resumen {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+
+
+
+/* RESPONSIVO */
+.hamburguesa {
+    display: none;
+    font-size: 25px;
+}
+
+@media (max-width: 768px) {
+    .search {
+        display: none;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #0a2a66;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hamburguesa {
+        display: block;
+    }
+}
+
+
+
+
+
+
+
+.footer {
+    background: #0d1b2a;
+    color: #ffffff;
+    padding: 40px 20px 10px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #00b4d8;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 13px;
+}
+
+
+
+
+
+
+
+
+/*CSS DE LA TABLA QUE ESTA EN IMPORTACION*/
+.containertabla {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* Estilo de tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Encabezados */
+th {
+    background-color: #1565c0;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Celdas */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Efecto hover */
+tr:hover {
+    background-color: #e3f2fd;
+}
+
+/* Total destacado */
+.total {
+    font-weight: bold;
+    background-color: #bbdefb;
+}
+
+
+
+
+
+
+
+
+
+/*ESTILO DE TEXTO Y PARRAFOS*/
+/* Sección de información */
+.info {
+    background: #B0C4DE;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+/* Subtítulos */
+.info h2 {
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+.info h3 {
+    color: #1565c0;
+    margin-top: 20px;
+}
+
+/* Texto */
+.info p {
+    line-height: 1.6;
+}
+
+/* Lista ordenada */
+.pasos ol {
+    padding-left: 20px;
+}
+
+.pasos li {
+    margin: 8px 0;
+}
+
+/* Lista de transporte */
+.tipos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tipos li {
+    background: #e3f2fd;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
